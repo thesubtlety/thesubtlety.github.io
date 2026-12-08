@@ -8,6 +8,10 @@ title: Renewing your StartCom SSL Cert
 wordpress_id: 141
 categories:
 - Miscellany
+build:
+  list: never
+sitemap:
+  disable: true
 ---
 
 Since I've forgotten how to do this over the past year, here are the directions for posterity.

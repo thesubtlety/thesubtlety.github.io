@@ -5,7 +5,10 @@ draft: false
 summary: "From specialist silos to a closed-loop security learning system."
 description: "A proposed operating model in which security evidence changes the right layer of the system and is then revalidated."
 tags: ["security", "operating model", "assurance"]
-featured: true
+build:
+  list: never
+sitemap:
+  disable: true
 blurb: "A model for using security test results to change the systems that need improvement and test those changes again."
 ---
 

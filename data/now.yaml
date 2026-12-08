@@ -1,6 +1,4 @@
 # Leave date empty to show a plain "Now" heading; set it (e.g. "March 2027") to stamp the block.
 date: ""
 text: |
-  I work through Adversis as a fractional security advisor to several organizations. My work includes penetration testing, AI security assessments, product security, privacy engineering, and helping engineering teams address security risks.
-
-  Outside client work, I continue to research identity and authorization, build security tools, and write about adversary emulation and the effectiveness of security controls.
+  I advise several companies on security through Adversis: penetration testing, AI security assessments, and product security. Outside client work, I’m researching identity and authorization and building tools.

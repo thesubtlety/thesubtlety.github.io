@@ -13,7 +13,7 @@
   <ul class="tools">
     {{- range partial "tools-by-date.html" $tools }}{{ partial "tool.html" . }}{{ end }}
   </ul>
-  <p class="more"><a href="{{ "/tools/" | relURL }}">All the tools →</a></p>
+  <p class="more"><a href="{{ "/tools/" | relURL }}">More tools →</a></p>
 </section>
 
 <section class="home-section" id="writing">
@@ -23,17 +23,14 @@
     <li class="post-item book">
       <span class="post-date">{{ .when }}</span>
       <span class="post-title"><a href="{{ .url }}"{{ if partial "is-external.html" .url }} target="_blank" rel="noopener"{{ end }}><em>{{ .title }}{{ with .subtitle }}: {{ . }}{{ end }}</em></a> — {{ .publisher }}</span>
-      <span class="post-summary">{{ .summary | markdownify }}</span>
     </li>
     {{- end }}
-    {{- $featured := where $posts "Params.featured" true }}{{ if lt (len $featured) 3 }}{{ $featured = $posts }}{{ end }}
-    {{- range first 6 $featured }}
+    {{- range first 5 $posts }}
     <li class="post-item">
       <span class="post-date">{{ .Date.Format "Jan 2006" }}</span>
       <span class="post-title">
         {{- $p := . }}{{ with .Params.external_url }}<a href="{{ . }}"{{ if partial "is-external.html" . }} target="_blank" rel="noopener"{{ end }}>{{ $p.Title }}</a>{{ else }}<a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>{{ end -}}
       </span>
-      {{- with .Params.blurb }}<span class="post-summary">{{ . | markdownify }}</span>{{ end }}
     </li>
     {{- end }}
   </ul>

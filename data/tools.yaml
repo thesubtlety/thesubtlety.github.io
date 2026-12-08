@@ -12,31 +12,13 @@ featured:
     url: https://github.com/adversis/tailsnitch
     lang: Go
     stars: 1123
-    description: Finds and helps fix Tailscale configuration problems. Hacker News claim to fame.
+    description: Finds and helps fix Tailscale configuration problems.
   - name: sketchy
     repo: adversis/sketchy
     url: https://github.com/adversis/sketchy
     lang: Go
     stars: 72
     description: Checks software for signs of malicious code before you run it. Handy post-git clone tool.
-  - name: webauthn-bridge
-    repo: thesubtlety/webauthn-bridge
-    url: https://github.com/thesubtlety/webauthn-bridge
-    lang: JavaScript
-    stars: 1
-    description: Tests WebAuthn and sign-in policies with a remote security key. All bets are off post-exploitation.
-  - name: llmunculus
-    repo: thesubtlety/llmunculus
-    url: https://github.com/thesubtlety/llmunculus
-    lang: C
-    stars: 0
-    description: Experimental portable executable with a tiny LLM and compiler that can send itself places. 2026 local LLMs are still weak.
-  - name: m365-ato-monitor
-    repo: adversis/m365-ato-monitor
-    url: https://github.com/adversis/m365-ato-monitor
-    lang: Python
-    stars: 1
-    description: Detects Microsoft 365 account takeover and email compromise without premium licenses. Open source and basically free.
 
 # Everything on /tools/, sorted there by last commit.
 all:

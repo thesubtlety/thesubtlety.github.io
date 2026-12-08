@@ -8,6 +8,10 @@ title: My Random Ramblings
 wordpress_id: 1
 categories:
 - Miscellany
+build:
+  list: never
+sitemap:
+  disable: true
 ---
 
 Here, shall I attempt to document some random doings related to computers, security, linuxstuff, windowsstuff, and most likely miscellany.
