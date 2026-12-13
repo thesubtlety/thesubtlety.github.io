@@ -15,16 +15,9 @@ timeZone = "America/Denver"
   [[params.elsewhere]]
     name = "GitHub"
     url = "https://github.com/thesubtlety"
-    note = "@thesubtlety, and @noahpotti"
   [[params.elsewhere]]
     name = "LinkedIn"
     url = "https://www.linkedin.com/in/noahpotti"
-  [[params.elsewhere]]
-    name = "Adversis"
-    url = "https://www.adversis.io"
-  [[params.elsewhere]]
-    name = "Puck Security"
-    url = "https://puck.security"
 
 [menus]
   [[menus.main]]

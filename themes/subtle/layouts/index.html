@@ -1,7 +1,6 @@
 {{ define "mainclass" }}home{{ end }}
 {{ define "main" }}
 {{- $tools := hugo.Data.tools.featured -}}
-{{- $now := hugo.Data.now -}}
 {{- $posts := where .Site.RegularPages "Section" "post" -}}
 
 <section class="intro prose">
@@ -37,8 +36,4 @@
   <p class="more"><a href="{{ "/post/" | relURL }}">More →</a></p>
 </section>
 
-<section class="home-section prose now" id="now">
-  <h2>Now{{ with $now.date }} <span class="now-date">{{ . }}</span>{{ end }}</h2>
-  {{ $now.text | markdownify }}
-</section>
 {{ end }}

@@ -11,7 +11,6 @@
   --underline: #c3ccd6;
   --accent: #2b5a8f;          /* navy, one step brighter than the ink */
   --accent-soft: #3d6fa6;
-  --now-accent: #2b5a8f;
   --code-bg: #f1f4f8;
   --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -28,7 +27,6 @@
     --underline: #47505b;
     --accent: #9dbbe0;
     --accent-soft: #86a7cf;
-    --now-accent: #9dbbe0;
     --code-bg: #1d232b;
   }
 }
@@ -70,12 +68,10 @@ main { padding-top: 1rem; padding-bottom: 4rem; }
 .site-nav a:hover { color: var(--ink); text-decoration: none; }
 
 .site-footer {
-  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem 1rem;
   padding-top: 1.25rem; padding-bottom: 3rem;
   border-top: 1px solid var(--rule);
-  font-family: var(--mono); font-size: 0.7rem; color: var(--ink-faint);
 }
-.footer-links { display: flex; gap: 1rem; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--mono); font-size: 0.7rem; }
 .footer-links a { color: var(--ink-soft); }
 
 /* Type */
@@ -160,13 +156,6 @@ th { font-family: var(--mono); font-size: 0.68rem; font-weight: 500; letter-spac
 .archive-year .year {
   font-family: var(--mono); font-weight: 500; font-size: 0.72rem; letter-spacing: 0.08em; color: var(--ink-faint);
   margin: 0 0 0.4rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--rule);
-}
-
-/* Now: the date is the point. */
-.now h2 .now-date { float: right; text-transform: none; letter-spacing: 0; color: var(--now-accent); }
-@media (min-width: 900px) {
-  .now { position: relative; }
-  .now h2 .now-date { float: none; position: absolute; left: -9.5ch; top: 0.05rem; width: 8ch; text-align: right; }
 }
 
 /* Posts */
