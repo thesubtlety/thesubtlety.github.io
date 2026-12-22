@@ -37,6 +37,7 @@ A collection of enduring references on security, risk, and adversarial thinking.
 
 - [Empirical Assessment of EDR Systems Against APTs](https://www.mdpi.com/2624-800X/1/3/21) `2021 [Journal Article]` - Karantzas and Patsakis. Eleven EDRs against 20 attack vectors; 10 attacks succeeded without an alert.
 - [Incident Response Scenarios](https://www.thesubtlety.com/incident-response-scenarios/) `[Website]` - Tabletop exercises for incident response teams, using Ryan McGeehan's scenarios. Not affiliated.
+- [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/) `[Website]` - Public incident reports read for the decisions: what responders could see at the time, what they did, and what they learned later. Links to the original accounts.
 - [Examining the Efficacy of Decoy-based and Psychological Cyber Deception (Tularosa Study)](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf) `2021 [USENIX PDF]` - Ferguson-Walter et al. With 130 red teamers, decoys slowed attackers down, and so did telling them deception might be present.
 - [Thinkst Canary](https://thinkst.com/ts/) `[Website]` - Honeypots and canary tokens, free and paid.
 
