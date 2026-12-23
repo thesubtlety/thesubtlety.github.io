@@ -1,0 +1,10 @@
+# Homepage "Projects" section: other sites under thesubtlety.com.
+- name: Breach Vectors
+  url: https://www.thesubtlety.com/breach-tracker/
+  description: Daily updated breach reports by access method.
+- name: Cybersecurity Casebook
+  url: https://www.thesubtlety.com/cybercasestudies/
+  description: Stories about security decisions.
+- name: Security Defaults Timeline
+  url: https://www.thesubtlety.com/security-defaults/
+  description: How controls change over time.

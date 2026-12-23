@@ -148,9 +148,12 @@ th { font-family: var(--mono); font-size: 0.68rem; font-weight: 500; letter-spac
 .post-title a:hover { color: var(--accent); }
 .venue { font-family: var(--mono); font-size: 0.62rem; color: var(--ink-faint); margin-left: 0.3rem; }
 .book .post-title a { color: var(--accent); }
+.item-desc { color: var(--ink-soft); }
+.post-item.undated .post-title { grid-column: 1 / -1; }
 @media (min-width: 900px) {
   .post-item { grid-template-columns: 6.5ch 1fr; margin-left: -7.5ch; }
   .post-item .post-summary { grid-column: 2; }
+  .post-item.undated .post-title { grid-column: 2; }
 }
 .archive-year { margin-top: 2rem; }
 .archive-year .year {

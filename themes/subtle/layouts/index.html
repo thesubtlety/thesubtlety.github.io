@@ -9,8 +9,14 @@
 
 <section class="home-section" id="tools">
   <h2>Tools</h2>
-  <ul class="tools">
-    {{- range partial "tools-by-date.html" $tools }}{{ partial "tool.html" . }}{{ end }}
+  <ul class="post-list">
+    {{- range partial "tools-by-date.html" $tools }}
+    {{- $pushed := .pushed }}{{ if and .repo (not $pushed) }}{{ $pushed = (partial "github-stats.html" .repo).pushed }}{{ end }}
+    <li class="post-item">
+      <span class="post-date" title="last commit">{{ with $pushed }}{{ time.Format "Jan 2006" . }}{{ end }}</span>
+      <span class="post-title"><a href="{{ .url }}"{{ if partial "is-external.html" .url }} target="_blank" rel="noopener"{{ end }}>{{ .name }}</a> <span class="item-desc">— {{ .description | markdownify }}</span></span>
+    </li>
+    {{- end }}
   </ul>
   <p class="more"><a href="{{ "/tools/" | relURL }}">More tools →</a></p>
 </section>
@@ -34,6 +40,17 @@
     {{- end }}
   </ul>
   <p class="more"><a href="{{ "/post/" | relURL }}">More →</a></p>
+</section>
+
+<section class="home-section" id="projects">
+  <h2>Projects</h2>
+  <ul class="post-list">
+    {{- range hugo.Data.sites }}
+    <li class="post-item undated">
+      <span class="post-title"><a href="{{ .url }}"{{ if partial "is-external.html" .url }} target="_blank" rel="noopener"{{ end }}>{{ .name }}</a>{{ with .description }} <span class="item-desc">— {{ . | markdownify }}</span>{{ end }}</span>
+    </li>
+    {{- end }}
+  </ul>
 </section>
 
 {{ end }}

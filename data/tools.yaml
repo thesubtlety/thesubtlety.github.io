@@ -19,6 +19,18 @@ featured:
     lang: Go
     stars: 72
     description: Checks software for signs of malicious code before you run it. Handy post-git clone tool.
+  - name: webauthn-bridge
+    repo: thesubtlety/webauthn-bridge
+    url: https://github.com/thesubtlety/webauthn-bridge
+    lang: JavaScript
+    stars: 1
+    description: Forwards a WebAuthn request to another device.
+  - name: go-decrypt-jenkins
+    repo: thesubtlety/go-decrypt-jenkins
+    url: https://github.com/thesubtlety/go-decrypt-jenkins
+    lang: Go
+    stars: 82
+    description: Decrypts Jenkins credential stores offline.
 
 # Everything on /tools/, sorted there by last commit.
 all:
@@ -169,7 +181,7 @@ all:
     lang: JavaScript
     tags: [offense, research]
     stars: 1
-    description: Tests WebAuthn and sign-in policies with a remote security key.
+    description: Forwards a WebAuthn request to another device.
   - name: m365-ato-monitor
     repo: adversis/m365-ato-monitor
     url: https://github.com/adversis/m365-ato-monitor
